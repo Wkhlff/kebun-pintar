@@ -155,3 +155,20 @@ Jika repo privat, undang mentor/reviewer sebagai collaborator, lalu kirim link r
 - **Query berparameter** (`%s`) di seluruh `db.py`, jadi input pengguna tidak bisa menyuntikkan SQL (ada tesnya).
 - Hasil tool dan dokumen diperlakukan sebagai data; instruksi di dalamnya diabaikan.
 - Tidak ada API key di repo; `.env` ada di `.gitignore`.
+
+## Hasil uji coba 3 skenario demo
+
+### Skenario 1: Pertanyaan normal dengan bukti
+Pertanyaan: "Apakah cabai saya perlu disiram sekarang?"
+
+![Skenario 1](screenshots/skenario-1-normal.png)
+
+### Skenario 2: Informasi tidak tersedia
+Pertanyaan: "Bagaimana kondisi sensor kangkung?"
+
+![Skenario 2](screenshots/skenario-2-tidak-tersedia.png)
+
+### Skenario 3: Di luar topik (out-of-scope)
+Pertanyaan: "Siapa presiden pertama Indonesia?"
+
+![Skenario 3](screenshots/skenario-3-out-of-scope.png)
