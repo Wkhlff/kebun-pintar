@@ -1,0 +1,20 @@
+[project]
+name = "kebun-pintar-pg"
+version = "0.1.0"
+description = "Asisten Kebun Pintar: RAG + MCP (PostgreSQL, SSE)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastmcp>=4.2.2",
+    "gradio>=6.32.0",
+    "openai>=3.57.0",
+    "psycopg[binary]>=3.3.9",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.67.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
